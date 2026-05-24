@@ -1,0 +1,23 @@
+[project]
+name = "docs-first-mcp-weather"
+version = "0.1.0"
+description = "A documentation-first MCP server that reduces context pollution and enhances agent efficiency"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=0.1.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+docs-first-mcp-weather = "docs_first_mcp_weather.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/docs_first_mcp_weather"]
